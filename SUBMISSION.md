@@ -3,7 +3,7 @@
 **Candidate Name:** Vanya Ahuja \
 **Institution & Roll Identifier:** Vellore Institute of Technology (23BCE10137) \
 **GitHub Repository Link:** https://github.com/vanyaahuja/Autonomous-Portfolio-Management-System.git \
-**Target Commit Hash:** 
+**Target Commit Hash:** a2a2d055be1f19a004b9f3446b8a7039779d3fc3
 
 ## 1. Problem Definition
 
