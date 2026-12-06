@@ -1,0 +1,12 @@
+services:
+  simulator:
+    image: yubi-portfolio:local
+    build:
+      context: .
+    network_mode: none
+    volumes:
+      - runs:/app/runs
+
+volumes:
+  runs:
+    name: yubi-portfolio-runs

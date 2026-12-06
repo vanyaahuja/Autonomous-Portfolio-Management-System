@@ -1,0 +1,96 @@
+{
+  "seed": 20261204,
+  "accounts": 50,
+  "sessions": 523,
+  "from": "2024-01-01",
+  "through": "2025-12-31",
+  "python": "3.14.0",
+  "sqlite": "3.50.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "created_utc": "2026-12-04T12:09:21.745860+00:00",
+  "results": [
+    {
+      "strategy": "cost-aware",
+      "runtime_seconds": 22.302,
+      "account_days": 26150,
+      "accounts_with_fills": 50,
+      "fills": 990,
+      "verification_failures": 0,
+      "verification_examples": [],
+      "journal_sha256": "b04ab9a9405e9eb6c8b9b2a6732aa24823e60b27cb8f51bbd86bc84d5daddbf9",
+      "decisions": {
+        "RESERVED": 23392,
+        "PARTIAL_FILL": 668,
+        "APPROVED": 950,
+        "NO_LIQUIDITY": 21622,
+        "PORTFOLIO_MARKS_UNAVAILABLE": 1526,
+        "MANDATE_CHANGED": 49,
+        "MANDATE_INACTIVE": 49,
+        "REMEDIATION": 40,
+        "ASSET_2_CAP": 4,
+        "NO_FEASIBLE_IMPROVEMENT": 1859,
+        "CASH_FLOOR": 1,
+        "END_OF_HORIZON": 50
+      },
+      "end_of_day_policy_exceptions_by_rule": {
+        "ASSET_2_CAP": 200,
+        "GROWTH_CAP": 198,
+        "ASSET_3_CAP": 46,
+        "RESTRICTED_3": 46,
+        "CASH_FLOOR": 306,
+        "WITHDRAWAL_RESERVE": 2
+      },
+      "longest_exception_run_sessions": 101,
+      "withdrawals_fully_funded": 50,
+      "withdrawals_due": 50,
+      "total_fees_paise": 1772199,
+      "total_notional_traded_paise": 2214638090,
+      "gross_traded_over_initial_capital": 1.0141,
+      "mean_daily_target_drift_bps_l1": 3872.69,
+      "median_account_twr_pct": 3.627,
+      "median_max_drawdown_pct": 1.926,
+      "planner_ms": {
+        "p50": 0.444,
+        "p95": 0.681,
+        "p99": 0.813
+      }
+    },
+    {
+      "strategy": "calendar",
+      "runtime_seconds": 4.002,
+      "account_days": 26150,
+      "accounts_with_fills": 50,
+      "fills": 162,
+      "verification_failures": 0,
+      "verification_examples": [],
+      "journal_sha256": "d740587ab8d8397d0a18c283228870956ae2f69480b8dce2d5ba3a6f4968d17e",
+      "decisions": {
+        "RESERVED": 2162,
+        "PARTIAL_FILL": 151,
+        "APPROVED": 162,
+        "CALENDAR_WAIT": 23089,
+        "NO_LIQUIDITY": 1963,
+        "PORTFOLIO_MARKS_UNAVAILABLE": 835,
+        "MANDATE_INACTIVE": 49,
+        "MANDATE_CHANGED": 2,
+        "END_OF_HORIZON": 50
+      },
+      "end_of_day_policy_exceptions_by_rule": {},
+      "longest_exception_run_sessions": 0,
+      "withdrawals_fully_funded": 50,
+      "withdrawals_due": 50,
+      "total_fees_paise": 444041,
+      "total_notional_traded_paise": 554954090,
+      "gross_traded_over_initial_capital": 0.2541,
+      "mean_daily_target_drift_bps_l1": 7558.6,
+      "median_account_twr_pct": 0.533,
+      "median_max_drawdown_pct": 1.539,
+      "planner_ms": {
+        "p50": 0.01,
+        "p95": 0.389,
+        "p99": 0.563
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!run.py
+!inspect_run.py
+!src/
+!src/**
+!tests/
+!tests/**
+**/__pycache__/
+**/*.pyc

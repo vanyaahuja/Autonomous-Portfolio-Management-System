@@ -1,0 +1,60 @@
+{
+  "seed": 97173,
+  "accounts": 50,
+  "sessions": 523,
+  "from": "2024-01-01",
+  "through": "2025-12-31",
+  "python": "3.14.0",
+  "sqlite": "3.50.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "created_utc": "2026-12-04T12:09:50.201941+00:00",
+  "results": [
+    {
+      "strategy": "cost-aware",
+      "runtime_seconds": 14.46,
+      "account_days": 26150,
+      "accounts_with_fills": 50,
+      "fills": 908,
+      "verification_failures": 0,
+      "verification_examples": [],
+      "journal_sha256": "58670be28b6f2db54b9cfe2ffde1a1a92b7d88fce0b09757e6ba5c677befd5f0",
+      "decisions": {
+        "RESERVED": 23998,
+        "PARTIAL_FILL": 672,
+        "APPROVED": 862,
+        "NO_LIQUIDITY": 22265,
+        "PORTFOLIO_MARKS_UNAVAILABLE": 1566,
+        "NO_FEASIBLE_IMPROVEMENT": 1253,
+        "MANDATE_CHANGED": 49,
+        "MANDATE_INACTIVE": 49,
+        "REMEDIATION": 46,
+        "ASSET_2_CAP": 8,
+        "SELL_LIMIT_OR_RESERVE": 2,
+        "END_OF_HORIZON": 50
+      },
+      "end_of_day_policy_exceptions_by_rule": {
+        "ASSET_2_CAP": 195,
+        "GROWTH_CAP": 183,
+        "ASSET_3_CAP": 42,
+        "RESTRICTED_3": 42,
+        "CASH_FLOOR": 202,
+        "WITHDRAWAL_RESERVE": 1
+      },
+      "longest_exception_run_sessions": 101,
+      "withdrawals_fully_funded": 50,
+      "withdrawals_due": 50,
+      "total_fees_paise": 1721009,
+      "total_notional_traded_paise": 2150681690,
+      "gross_traded_over_initial_capital": 0.9315,
+      "mean_daily_target_drift_bps_l1": 4165.62,
+      "median_account_twr_pct": 4.423,
+      "median_max_drawdown_pct": 1.657,
+      "planner_ms": {
+        "p50": 0.22,
+        "p95": 0.645,
+        "p99": 0.814
+      }
+    }
+  ]
+}
