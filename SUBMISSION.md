@@ -1,9 +1,9 @@
 # Problem 5 — Autonomous Portfolio Management System
 
-Candidate Name: Vanya Ahuja
-Institution & Roll Identifier: Vellore Institute of Technology (23BCE10137)
-GitHub Repository Link: https://github.com/vanyaahuja/Autonomous-Portfolio-Management-System.git
-Target Commit Hash: [Provide frozen SHA in coordinator submission]
+**Candidate Name:** Vanya Ahuja \
+**Institution & Roll Identifier:** Vellore Institute of Technology (23BCE10137) \
+**GitHub Repository Link:** https://github.com/vanyaahuja/Autonomous-Portfolio-Management-System.git \
+**Target Commit Hash:** 
 
 ## 1. Problem Definition
 
